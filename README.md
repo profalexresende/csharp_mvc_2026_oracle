@@ -1,96 +1,24 @@
-# 🎵 Playlist de Músicas - ASP.NET MVC
+# 🎵 Playlist de Músicas - ASP.NET MVC com Oracle
 
-Projeto desenvolvido para fins didáticos com o objetivo de ensinar o padrão MVC (Model-View-Controller) utilizando ASP.NET Core.
+## 📌 Descrição
+Aplicação web em ASP.NET Core MVC para gerenciamento de músicas com operações CRUD e persistência em Oracle usando Entity Framework Core.
 
-## 📚 Sobre o projeto
+## 🚀 Comandos principais
 
-Este sistema permite gerenciar uma playlist de músicas com operações básicas de CRUD: criar música, listar músicas, editar música e excluir música. Os dados são armazenados em memória utilizando uma lista, ou seja, não há banco de dados. Ao reiniciar o sistema, os dados são perdidos.
+### Clonar repositório
+git clone https://github.com/profalexresende/csharp_mvc_2026_oracle.git
 
-## 🧠 O que é MVC
+### Restaurar dependências
+dotnet restore
 
-MVC é um padrão de arquitetura que separa a aplicação em três partes principais.
+## 🔄 Comandos de migration
 
-O Model (Modelo) é responsável pelos dados e regras de negócio.  
-A View (Visão) é responsável pela interface com o usuário.  
-O Controller (Controlador) controla o fluxo da aplicação.
+Criar migration:
+dotnet ef migrations add NomeDaMigration
 
-## 🧱 Estrutura do projeto
+Atualizar banco:
+dotnet ef database update
 
-```
-Controllers/
-   MusicaController.cs
+Remover migration:
+dotnet ef migrations remove
 
-Models/
-   Musica.cs
-
-Dados/
-   BancoFake.cs
-
-Views/
-   Musica/
-      Index.cshtml
-      Create.cshtml
-      Edit.cshtml
-      Delete.cshtml
-```
-
-## 🎵 Model: Musica
-
-```csharp
-public class Musica
-{
-    public int Id { get; set; }
-    public string Titulo { get; set; }
-    public string Artista { get; set; }
-    public string Genero { get; set; }
-    public int DuracaoMinutos { get; set; }
-    public bool Favorita { get; set; }
-}
-```
-
-## 🗃️ BancoFake
-
-```csharp
-public static class BancoFake
-{
-    public static List<Musica> Musicas = new List<Musica>();
-    public static int ProximoId = 1;
-}
-```
-
-## 🎮 Controller
-
-Ações principais:
-
-- Index → lista músicas  
-- Create → cria música  
-- Edit → edita música  
-- Delete → exclui música  
-
-## ▶️ Como executar
-
-Clone o repositório:
-
-```
-git clone https://github.com/profalexresende/csharp_mvc_2026.git
-```
-
-Execute o projeto no Visual Studio (F5)
-
-Acesse:
-
-```
-/Musica
-```
-
-## 🚀 Tecnologias
-
-- ASP.NET Core MVC  
-- C#  
-- Razor  
-
-## ⚠️ Observações
-
-Dados em memória (não persistem).
-
-## ⭐ Projeto educacional
