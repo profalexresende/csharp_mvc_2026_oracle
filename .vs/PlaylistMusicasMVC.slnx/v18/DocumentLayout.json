@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Alex\\csharp_mvc_2026-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|c:\\alex\\csharp_mvc_2026-main\\playlistmusicasmvc\\views\\musica\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|solutionrelative:playlistmusicasmvc\\views\\musica\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|c:\\alex\\csharp_mvc_2026-main\\playlistmusicasmvc\\views\\musica\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|solutionrelative:playlistmusicasmvc\\views\\musica\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|c:\\alex\\csharp_mvc_2026-main\\playlistmusicasmvc\\views\\musica\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|solutionrelative:playlistmusicasmvc\\views\\musica\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|c:\\alex\\csharp_mvc_2026-main\\playlistmusicasmvc\\views\\musica\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|solutionrelative:playlistmusicasmvc\\views\\musica\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|c:\\alex\\csharp_mvc_2026-main\\playlistmusicasmvc\\controllers\\musicacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D40BCEB-4E64-E48A-3B22-872F33B2EA61}|PlaylistMusicasMVC\\PlaylistMusicasMVC.csproj|solutionrelative:playlistmusicasmvc\\controllers\\musicacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PlaylistMusicasMVC\\Views\\Musica\\Delete.cshtml",
+              "ToolTip": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Delete.cshtml",
+              "RelativeToolTip": "PlaylistMusicasMVC\\Views\\Musica\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T00:28:17.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MusicaController.cs",
+              "DocumentMoniker": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Controllers\\MusicaController.cs",
+              "RelativeDocumentMoniker": "PlaylistMusicasMVC\\Controllers\\MusicaController.cs",
+              "ToolTip": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Controllers\\MusicaController.cs",
+              "RelativeToolTip": "PlaylistMusicasMVC\\Controllers\\MusicaController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T00:18:14.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Index.cshtml",
+              "RelativeDocumentMoniker": "PlaylistMusicasMVC\\Views\\Musica\\Index.cshtml",
+              "ToolTip": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Index.cshtml",
+              "RelativeToolTip": "PlaylistMusicasMVC\\Views\\Musica\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T00:07:36.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PlaylistMusicasMVC\\Views\\Musica\\Edit.cshtml",
+              "ToolTip": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Edit.cshtml",
+              "RelativeToolTip": "PlaylistMusicasMVC\\Views\\Musica\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T00:07:12.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Create.cshtml",
+              "RelativeDocumentMoniker": "PlaylistMusicasMVC\\Views\\Musica\\Create.cshtml",
+              "ToolTip": "C:\\Alex\\csharp_mvc_2026-main\\PlaylistMusicasMVC\\Views\\Musica\\Create.cshtml",
+              "RelativeToolTip": "PlaylistMusicasMVC\\Views\\Musica\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-28T00:06:26.274Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

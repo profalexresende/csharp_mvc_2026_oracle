@@ -1,0 +1,33 @@
+﻿@model List<PlaylistMusicasMVC.Models.Musica>
+
+<h2>Minha Playlist</h2>
+
+<a href="/Musica/Create">Adicionar Música</a>
+
+<table border="1">
+    <tr>
+        <th>Título</th>
+        <th>Artista</th>
+        <th>Gênero</th>
+        <th>Duração</th>
+        <th>Favorita</th>
+        <th>Ações</th>
+    </tr>
+
+    @foreach (var m in Model)
+    {
+        <tr>
+            <td>@m.Titulo</td>
+            <td>@m.Artista</td>
+            <td>@m.Genero</td>
+            <td>@m.DuracaoMinutos min</td>
+
+            <td>@(m.Favorita == 1 ? "⭐" : "")</td>
+
+            <td>
+                <a href="/Musica/Edit/@m.Id">Editar</a> |
+                <a href="/Musica/Delete/@m.Id">Excluir</a>
+            </td>
+        </tr>
+    }
+</table>
